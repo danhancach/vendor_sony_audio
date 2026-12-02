@@ -6,15 +6,16 @@ Stock `com.sonyericsson.soundenhancement` priv-app for Sony audio mode UI:
 - Dolby / DSEE-HX / equalizer / spatial toggles (`AudioManager.setParameters`)
 - Effect priority app list: requires stock `ExtendedAudioService` (`content://extaudio/info`)
 
-## Blobs
+## Blobs / Source SSOT
 
-From `.stock-fw/extracted` (firmware `67.2.A.3.178`):
+UI hoạt động hiện tại là bản nguồn mở Material 3 Expressive trong
+`hardware/sony/XperiaModules/Audio/SoundEnhancement` (xem `Android.bp` tại thư mục này; prebuilt APK trong `proprietary/` đã được tắt).
+
+File APK trong `proprietary/` chỉ được giữ làm tham chiếu lịch sử khi đối chiếu với stock firmware `67.2.A.3.178` (`.stock-fw/extracted`):
 
 ```bash
 ./extract-from-stock.sh
 ```
-
-`SoundEnhancement.apk` trong `proprietary/` đã được xử lý local (UI lag SelectAppActivity / AppsManager). **Không** ship smali/apk patch trong repo này — binary đã vá là SSOT. Sau khi extract lại từ stock sạch, cần áp lại chỉnh sửa APK thủ công trước khi commit blob.
 
 ## Depends on
 
