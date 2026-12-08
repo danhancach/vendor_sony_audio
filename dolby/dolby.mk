@@ -27,13 +27,14 @@ PRODUCT_PACKAGES += \
     daxService \
     com.dolby.daxservice.xml \
     dax-default.xml \
+    dax-default-spatializer.xml \
     media_codecs_dolby_audio.xml \
     vendor.dolby.hardware.dms@2.0 \
     vendor.dolby.hardware.dms@2.0_vendor \
-    vendor.dolby.hardware.dms@2.0-impl \
-    vendor.dolby.hardware.dms@2.0-service \
-    vendor.dolby.hardware.dms@2.0-service.rc \
-    vendor.dolby.hardware.dms.xml \
+    vendor.dolby.dms-V1-ndk \
+    vendor.dolby.dms.service \
+    dms-service.rc \
+    vendor.dolby.dms.xml \
     vendor.dolby.media.c2@1.0-service \
     vendor.dolby.media.c2@1.0-service.rc \
     vendor.dolby.media.c2@1.0-service.xml \
@@ -51,6 +52,7 @@ PRODUCT_PACKAGES += \
     libdeccfg \
     libdlbdsservice \
     libdlbpreg \
+    libdmshal \
     libiVptApi \
     libiVptHkiDec \
     libiVptLibC \
@@ -58,9 +60,9 @@ PRODUCT_PACKAGES += \
     librebuffering \
     libtsrspkenhance \
     libznr \
-    libdlbvol \
-    libswdap \
-    libswgamedap \
+    libdlbvolaidl \
+    libswdapaidl \
+    libswgamedapaidl \
     libswvqe \
     libdnnrwrapper \
     libznrwrapper

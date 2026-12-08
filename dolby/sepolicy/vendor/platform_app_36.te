@@ -1,6 +1,4 @@
-# Android 17: platform priv-apps targetSdk 36 use platform_app_36, not platform_app
-allow platform_app_36 hal_dms_hwservice:hwservice_manager find;
-
+# Android 17: platform priv-apps targetSdk 36+ use platform_app_36, not platform_app
 binder_call(platform_app_36, hal_dms_default)
 
 hal_client_domain(platform_app_36, hal_dms)

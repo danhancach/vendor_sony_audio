@@ -67,10 +67,10 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.dolby.hardware.dms@2.0",
     defaults: ["dolby_system_ext_lib_defaults"],
-    target: { android_arm64: { srcs: ["proprietary/system_ext/lib64/vendor.dolby.hardware.dms@2.0.so"] } },
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0.so"] } },
 }
 
-// Vendor copy for dms@2.0-service + codec2 (vendor linker namespace cannot load system_ext).
+// Ban copy vendor cho libdmshal + codec2
 cc_prebuilt_library_shared {
     name: "vendor.dolby.hardware.dms@2.0_vendor",
     defaults: ["dolby_vendor_lib_defaults"],
@@ -79,16 +79,22 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.dolby.hardware.dms@2.0-impl",
+    name: "vendor.dolby.dms-V1-ndk",
     defaults: ["dolby_vendor_lib_defaults"],
-    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0-impl.so"] } },
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/vendor.dolby.dms-V1-ndk.so"] } },
+}
+
+cc_prebuilt_library_shared {
+    name: "libdmshal",
+    defaults: ["dolby_vendor_lib_defaults"],
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/libdmshal.so"] } },
 }
 
 cc_prebuilt_binary {
-    name: "vendor.dolby.hardware.dms@2.0-service",
+    name: "vendor.dolby.dms.service",
     defaults: ["dolby_vendor_lib_defaults"],
     relative_install_path: "hw",
-    target: { android_arm64: { srcs: ["proprietary/vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service"] } },
+    target: { android_arm64: { srcs: ["proprietary/vendor/bin/hw/vendor.dolby.dms.service"] } },
 }
 
 cc_prebuilt_binary {
@@ -113,9 +119,9 @@ cc_prebuilt_binary {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.dolby.hardware.dms.xml",
+    name: "vendor.dolby.dms.xml",
     owner: "sony",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.dolby.hardware.dms.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.dolby.dms.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -131,8 +137,8 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc {
-    name: "vendor.dolby.hardware.dms@2.0-service.rc",
-    src: "configs/init/vendor.dolby.hardware.dms@2.0-service.rc",
+    name: "dms-service.rc",
+    src: "proprietary/vendor/etc/init/dms-service.rc",
     filename_from_src: true,
     sub_dir: "init",
     soc_specific: true,
@@ -149,6 +155,14 @@ prebuilt_etc {
 prebuilt_etc {
     name: "dax-default.xml",
     src: "proprietary/vendor/etc/dolby/dax-default.xml",
+    filename_from_src: true,
+    sub_dir: "dolby",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "dax-default-spatializer.xml",
+    src: "proprietary/vendor/etc/dolby/dax-default-spatializer.xml",
     filename_from_src: true,
     sub_dir: "dolby",
     soc_specific: true,
@@ -284,21 +298,21 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdlbvol",
+    name: "libdlbvolaidl",
     defaults: ["dolby_soundfx_defaults"],
-    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libdlbvol.so"] } },
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libdlbvolaidl.so"] } },
 }
 
 cc_prebuilt_library_shared {
-    name: "libswdap",
+    name: "libswdapaidl",
     defaults: ["dolby_soundfx_defaults"],
-    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libswdap.so"] } },
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libswdapaidl.so"] } },
 }
 
 cc_prebuilt_library_shared {
-    name: "libswgamedap",
+    name: "libswgamedapaidl",
     defaults: ["dolby_soundfx_defaults"],
-    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libswgamedap.so"] } },
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libswgamedapaidl.so"] } },
 }
 
 cc_prebuilt_library_shared {

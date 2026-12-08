@@ -1,0 +1,2 @@
+# AIDL vendor.dolby.dms.IDms/default: cho client find va server add
+hal_attribute_service(hal_dms, hal_dms_service)

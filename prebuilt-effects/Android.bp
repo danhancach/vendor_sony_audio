@@ -1,0 +1,35 @@
+// Prebuilt effect AIDL tu 1VII cho pdx237 (DSEE Ultimate va 360 Upmix)
+
+cc_prebuilt_library_shared {
+    name: "libdseeaidl",
+    owner: "sony",
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    soc_specific: true,
+    relative_install_path: "soundfx",
+    target: {
+        android_arm64: {
+            srcs: ["vendor/lib64/soundfx/libdseeaidl.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtsrupmixaidl",
+    owner: "sony",
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    soc_specific: true,
+    relative_install_path: "soundfx",
+    target: {
+        android_arm64: {
+            srcs: ["vendor/lib64/soundfx/libtsrupmixaidl.so"],
+        },
+    },
+}

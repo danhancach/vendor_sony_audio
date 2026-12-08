@@ -1,6 +1,4 @@
-# daxService (platform-signed, targetSdk 36) runs as platform_app_36 on Android 17.
-allow platform_app_36 hal_dms_hwservice:hwservice_manager find;
-
+# daxService (platform-signed, targetSdk 36+) runs as platform_app_36 on Android 17.
 binder_call(platform_app_36, hal_dms_default)
 
 allow platform_app_36 hal_dms_default:fd use;
