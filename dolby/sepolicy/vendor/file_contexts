@@ -1,4 +1,4 @@
-# Sony stock A15 Dolby
+# Sony Xperia Dolby (1VII DMS AIDL + A15 C2)
 /(system/vendor|vendor)/bin/hw/vendor\.dolby\.media\.c2@1\.0-service       u:object_r:mediacodec_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.dolby\.dms\.service       u:object_r:hal_dms_default_exec:s0
 

@@ -1,4 +1,4 @@
-// Sony Xperia 5 V stock A15 Dolby (pdx237)
+// Sony Xperia Dolby AIDL (1VII DAP/DMS stack + A15 C2/DSP blobs cho pdx237)
 // SPDX-License-Identifier: Apache-2.0
 
 soong_namespace {

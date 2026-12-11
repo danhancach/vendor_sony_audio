@@ -1,4 +1,4 @@
-# Sony Xperia 5 V stock A15 Dolby (sm8550 / pdx237)
+# Sony Xperia Dolby AIDL (1VII DAP/DMS stack + A15 C2/DSP blobs cho sm8550 / pdx237)
 
 PRODUCT_SOONG_NAMESPACES += \
     vendor/sony/audio/dolby \
