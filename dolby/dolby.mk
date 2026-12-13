@@ -49,6 +49,7 @@ PRODUCT_PACKAGES += \
     libcodec2_soft_dolby \
     libcodec2_store_dolby \
     libdapparamstorage \
+    libspatializerparamstorage \
     libdeccfg \
     libdlbdsservice \
     libdlbpreg \
@@ -63,6 +64,7 @@ PRODUCT_PACKAGES += \
     libdlbvolaidl \
     libswdapaidl \
     libswgamedapaidl \
+    libswspatializeraidl \
     libswvqe \
     libdnnrwrapper \
     libznrwrapper

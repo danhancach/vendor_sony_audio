@@ -23,6 +23,7 @@ a15:vendor/lib64/libaudiosnpewrapper_context.so
 a15:vendor/lib64/libcodec2_soft_dolby.so
 1vii:vendor/lib64/libcodec2_store_dolby.so
 1vii:vendor/lib64/libdapparamstorage.so
+1vii:vendor/lib64/libspatializerparamstorage.so
 1vii:vendor/lib64/libdeccfg.so
 1vii:vendor/lib64/libdlbdsservice.so
 1vii:vendor/lib64/libdlbpreg.so
@@ -40,5 +41,6 @@ a15:vendor/lib64/libznr.so
 a15:vendor/lib64/soundfx/libdnnrwrapper.so
 1vii:vendor/lib64/soundfx/libswdapaidl.so
 1vii:vendor/lib64/soundfx/libswgamedapaidl.so
+1vii:vendor/lib64/soundfx/libswspatializeraidl.so
 a15:vendor/lib64/soundfx/libswvqe.so
 a15:vendor/lib64/soundfx/libznrwrapper.so

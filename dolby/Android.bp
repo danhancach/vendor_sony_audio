@@ -238,6 +238,12 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libspatializerparamstorage",
+    defaults: ["dolby_vendor_lib_defaults"],
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/libspatializerparamstorage.so"] } },
+}
+
+cc_prebuilt_library_shared {
     name: "libdeccfg",
     defaults: ["dolby_vendor_lib_defaults"],
     target: { android_arm64: { srcs: ["proprietary/vendor/lib64/libdeccfg.so"] } },
@@ -313,6 +319,12 @@ cc_prebuilt_library_shared {
     name: "libswgamedapaidl",
     defaults: ["dolby_soundfx_defaults"],
     target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libswgamedapaidl.so"] } },
+}
+
+cc_prebuilt_library_shared {
+    name: "libswspatializeraidl",
+    defaults: ["dolby_soundfx_defaults"],
+    target: { android_arm64: { srcs: ["proprietary/vendor/lib64/soundfx/libswspatializeraidl.so"] } },
 }
 
 cc_prebuilt_library_shared {
