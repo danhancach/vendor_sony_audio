@@ -14,16 +14,8 @@ android_app_import {
     system_ext_specific: true,
 }
 
-// Prebuilt blob duoc thay the bang ban nguon mo Material 3 Expressive tai hardware/sony/XperiaModules/Audio/SoundEnhancement
-// android_app_import {
-//     name: "SoundEnhancement",
-//     owner: "sony",
-//     apk: "proprietary/system_ext/priv-app/SoundEnhancement/SoundEnhancement.apk",
-//     certificate: "platform",
-//     dex_preopt: { enabled: false },
-//     privileged: true,
-//     system_ext_specific: true,
-// }
+// SoundEnhancement build tu source tai hardware/sony/XperiaModules/Audio/SoundEnhancement
+// (khai bao PRODUCT_PACKAGES tai device/sony/pdx237/device.mk).
 
 
 prebuilt_etc {

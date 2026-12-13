@@ -9,9 +9,9 @@ Stock `com.sonyericsson.soundenhancement` priv-app for Sony audio mode UI:
 ## Blobs / Source SSOT
 
 UI hoạt động hiện tại là bản nguồn mở Material 3 Expressive trong
-`hardware/sony/XperiaModules/Audio/SoundEnhancement` (xem `Android.bp` tại thư mục này; prebuilt APK trong `proprietary/` đã được tắt).
+`hardware/sony/XperiaModules/Audio/SoundEnhancement` (khai báo `PRODUCT_PACKAGES` tại `device/sony/pdx237/device.mk`). Prebuilt APK đã được gỡ khỏi `proprietary/` và `proprietary-files.txt`.
 
-File APK trong `proprietary/` chỉ được giữ làm tham chiếu lịch sử khi đối chiếu với stock firmware `67.2.A.3.178` (`.stock-fw/extracted`):
+Các blob phụ trợ còn lại được trích xuất từ stock firmware `67.2.A.3.178` (`.stock-fw/extracted`):
 
 ```bash
 ./extract-from-stock.sh

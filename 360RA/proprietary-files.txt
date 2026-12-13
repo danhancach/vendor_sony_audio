@@ -1,7 +1,6 @@
 # Stock A15 360RA blobs — paths relative to .stock-fw/extracted and proprietary/
 # Regenerate: ./extract-from-stock.sh
 
-product/app/ThreeSixtyRASettings/ThreeSixtyRASettings.apk
 product/priv-app/ThreeSixtyRASystem/ThreeSixtyRASystem.apk
 product/overlay/ThreeSixtyRASystem-pdx237-Overlay.apk
 product/framework/com.sony.threesixtyra.audiofx.jar

@@ -5,7 +5,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_PACKAGES += \
     ExtendedAudioService \
-    SoundEnhancement \
     com.sonymobile.audioutil.xml \
     com.sonyericsson.soundenhancement.xml \
     exceptions-soundenhancement.xml \

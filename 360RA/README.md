@@ -8,7 +8,7 @@ Stock blobs from `.stock-fw/extracted` via `./extract-from-stock.sh`.
 - Codec2 deps (stock vendor): `libcodec2_soft_common`, `libsfplugin_ccodec_utils` — required by mha1/mhm1 in vendor namespace
 - Sound effects: spatializer (`libtsrspatializer`), upmix, Sony `libbundlewrapper` (+ bundle1–4 from sm8550-common)
 - Config: seed `configs/360ra-data/` → `/vendor/etc/360ra/` → copied to `/data/vendor/360ra/` on boot (`init.sony-360ra.rc`)
-- Apps: ThreeSixtyRASettings, ThreeSixtyRASystem (+ pdx237 overlay)
+- Apps: ThreeSixtyRASystem (+ pdx237 overlay)
 - Framework: `com.sony.threesixtyra.audiofx.jar`
 
 Requires `TARGET_SUPPORTS_360RA := true` in device.mk (enables `init.sony-360ra.rc` + `audio_effects.xml` spatializer entries).
